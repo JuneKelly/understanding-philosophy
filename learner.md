@@ -36,8 +36,8 @@ Diagnostic, 2026-12-05 (answers in the learner's words where useful):
   struggle to find the justification in experience." That is closer to Kant's answer than Hume's
   problem. Hume: we never perceive necessary connection, only constant conjunction, and the causal
   principle is neither true by definition nor provable from experience without circularity. This
-  matches the Kant workbook's diagnostic (a loose grasp of Hume). Unit 8 must sharpen it, and unit 9
-  should show Kant turning "baked in" into a thesis.
+  matches the Kant workbook's diagnostic (a loose grasp of Hume). Unit 10 (Hume) must sharpen it,
+  and unit 11 (Kant I) should show Kant turning "baked in" into a thesis.
 - **Argument practice:** good instinct. Rejected "everything changes, so nothing can be known"
   because no link is drawn between change and knowing, and offered a counterexample (we know of
   things that have changed). Didn't state the hidden premise ("knowledge requires unchanging
@@ -51,7 +51,7 @@ Diagnostic, 2026-12-05 (answers in the learner's words where useful):
 
 - About 2 hours per week, one unit per week. In for the long haul: on 2026-12-05 asked for more
   units and more material wherever that leads to greater understanding, and welcomed splitting
-  and expanding units (the plan went from 25 to 54 units). Wants science (thermodynamics,
+  and expanding units (the plan went from 25 to 54 units, then to 57 after a review). Wants science (thermodynamics,
   information theory, cybernetics) and Bergson covered properly.
 - **Bias toward over-teaching** rather than under-teaching (learner's explicit request): fuller
   explanations, more worked examples, terms defined even if they may be familiar.
@@ -84,5 +84,7 @@ Diagnostic, 2026-12-05 (answers in the learner's words where useful):
 | O14 Bergson | not started | |
 | O15 Energy, entropy, evolution | not started | |
 | O16 Computation, cybernetics, information, Simondon | not started | |
+| O17 Feminist theory (Beauvoir, Irigaray, Haraway) | not started | |
+| O18 Fictions and esoteric sources of the CCRU | not started | |
 
 ## Inquiry log

@@ -11,9 +11,10 @@ fully, takes in enough analytic philosophy to make sense of the analytic/contine
 keeps tying each figure forward to where the CCRU milieu picks them up. Because the CCRU milieu
 builds as much on science as on philosophy, it also covers thermodynamics, evolution, computation,
 cybernetics and information theory, and Bergson and Simondon, at the level needed to read those
-borrowings critically. It ends with a guided off-ramp into reading the primary texts. The learner
-is in this for the long haul and prefers depth to speed: 54 units, about a year at one unit a
-week.
+borrowings critically. It also covers feminist theory, and the fiction and esoteric systems that
+the CCRU's theory-fiction is built from. It ends with a guided off-ramp into reading the primary
+texts. The learner is in this for the long haul and prefers depth to speed: 57 units, a little
+over a year at one unit a week.
 
 ## Learning objectives
 
@@ -62,6 +63,12 @@ week.
   feedback, homeostasis, systems), Shannon information and its relation to entropy, Maxwell's
   demon, dissipative structures, and Simondon's individuation, and assess how D&G, Plant, Land and
   the CCRU use them.
+- **O17** Explain the key positions of feminist theory that this milieu engages: Beauvoir's woman
+  as Other, Irigaray's critique of psychoanalysis and of women as objects of exchange, and
+  Haraway's cyborg. Say how Plant's cyberfeminism relates to each.
+- **O18** Recognise and explain the fictions and esoteric systems the CCRU milieu builds with
+  (Lovecraft, Burroughs, Ballard, Gibson and cyberpunk; Kabbalah and gematria, Theosophy, chaos
+  magic), and what theory-fiction and hyperstition take from them.
 
 ## Syllabus
 
@@ -146,7 +153,7 @@ week.
 17. **17-marx-capital: Marx II: Value, Capital and Machines.** The commodity and its fetishism,
     labour power and surplus value, M–C–M′, capital as self-valorising value, the tendency of the
     rate of profit to fall, the *Grundrisse*'s Fragment on Machines. Forward ties: *Anti-Oedipus*,
-    operaismo (unit 48), Land's capital as a runaway process, Fisher's capitalist realism.
+    operaismo (unit 51), Land's capital as a runaway process, Fisher's capitalist realism.
     Objectives: O1, O6. Prerequisites: 16.
 18. **18-schopenhauer-nietzsche: Schopenhauer and the Early Nietzsche.** Schopenhauer's world as
     will and representation, pessimism; *The Birth of Tragedy* (Apollo and Dionysus), "On Truth and
@@ -241,8 +248,10 @@ week.
     Marxism, ideological state apparatuses, interpellation. Forward ties: Žižek, Fisher's
     capitalist realism. Objectives: O1, O10. Prerequisites: 17, 35.
 37. **37-derrida: Derrida: Différance and Deconstruction.** The critique of the metaphysics of
-    presence, speech and writing, *différance*, the trace, deconstruction as reading practice.
-    Objectives: O1, O10. Prerequisites: 24, 34.
+    presence, speech and writing, *différance*, the trace, deconstruction as reading practice;
+    late Derrida's *Specters of Marx* (1993): the spectre, "the time is out of joint", and
+    hauntology. Forward ties: Fisher's hauntology (unit 57). Objectives: O1, O10. Prerequisites:
+    17, 24, 34.
 38. **38-foucault: Foucault: Power, Knowledge, Discipline.** Archaeology and the episteme, the
     "death of man", genealogy, power/knowledge, discipline and the panopticon, biopower, "Postscript
     on the Societies of Control" (Deleuze's sequel). Objectives: O1, O10. Prerequisites: 19, 34.
@@ -250,67 +259,93 @@ week.
     ephemeral skin, intensities, the "evil book"), *The Postmodern Condition* (incredulity toward
     metanarratives), the sublime. Forward ties: Land's "Meltdown", accelerationism. Objectives: O1,
     O10. Prerequisites: 13, 17, 22.
+40. **40-feminist-theory: Beauvoir, Irigaray, Haraway.** Beauvoir's *The Second Sex* (woman as
+    Other, "one is not born, but becomes, a woman"); Irigaray's *Speculum of the Other Woman* and
+    *This Sex Which Is Not One* (the critique of Freud, Lacan and Plato, mimesis, "Women on the
+    Market"); Haraway's "A Cyborg Manifesto". Forward ties: D&G's "becoming-woman" and its feminist
+    critics, Plant's cyberfeminism (which leans on Irigaray and is usually read against Haraway).
+    Objectives: O1, O17. Prerequisites: 25, 31, 35, 38.
 
-### Part IX: Deleuze and Guattari
+### Part IX: Fictions
 
-40. **40-deleuze-portraits: Deleuze's Portraits: Hume, Nietzsche, Bergson, Spinoza.** How Deleuze
+41. **41-lovecraft-burroughs: Lovecraft and Burroughs.** Lovecraft's cosmic horror, the Outside,
+    the Cthulhu mythos and the *Necronomicon* as a fiction that took on a life of its own;
+    Burroughs's *Naked Lunch*, the cut-up method, language as a virus, control (the source of
+    Deleuze's word), the Nova trilogy and *The Ghost of Chance* (Captain Mission and the lemurs).
+    Forward ties: D&G's uses of Lovecraft and Burroughs, the CCRU's Lemurian time war,
+    hyperstition, Fisher's weird. Objectives: O1, O18. Prerequisites: 38.
+42. **42-ballard-gibson: Ballard, Gibson and Cyberpunk.** New Wave science fiction and Ballard's
+    "inner space" (*The Atrocity Exhibition*, *Crash*); Gibson's *Neuromancer* (cyberspace, the
+    matrix, Wintermute, the Dixie Flatline) and cyberpunk; Cronenberg's *Videodrome* and
+    *Terminator*-style machine apocalypse. Forward ties: Land's "Meltdown", Plant's matrix,
+    Fisher's thesis *Flatline Constructs*. Objectives: O1, O18. Prerequisites: 31, 41.
+
+### Part X: Deleuze and Guattari
+
+43. **43-deleuze-portraits: Deleuze's Portraits: Hume, Nietzsche, Bergson, Spinoza.** How Deleuze
     reads the history of philosophy ("buggery"), and the concepts he takes from each of his
     monographs. A synthesis unit that gathers threads from units 4–23. Objectives: O1, O11.
     Prerequisites: 07, 10, 19, 23.
-41. **41-difference-repetition: Deleuze: Difference and Repetition.** The image of thought,
+44. **44-difference-repetition: Deleuze: Difference and Repetition.** The image of thought,
     difference in itself, univocity, repetition and the three syntheses of time, the virtual and
-    the actual, intensity, the reversal of Platonism. Objectives: O1, O11. Prerequisites: 40.
-42. **42-logic-of-sense: Deleuze: The Logic of Sense.** Sense and nonsense, Stoic events, Lewis
-    Carroll, surfaces and depths, the phantasm. Objectives: O1, O11. Prerequisites: 04, 41.
-43. **43-anti-oedipus: Deleuze & Guattari: Anti-Oedipus.** Guattari and institutional psychiatry,
+    the actual, intensity, the reversal of Platonism. Objectives: O1, O11. Prerequisites: 43.
+45. **45-logic-of-sense: Deleuze: The Logic of Sense.** Sense and nonsense, Stoic events, Lewis
+    Carroll, surfaces and depths, the phantasm. Objectives: O1, O11. Prerequisites: 04, 44.
+46. **46-anti-oedipus: Deleuze & Guattari: Anti-Oedipus.** Guattari and institutional psychiatry,
     desiring-machines, the body without organs, the three syntheses, critique of Oedipus,
     schizoanalysis, coding, overcoding and capitalism's decoding and axiomatic, "accelerate the
-    process". Objectives: O1, O11. Prerequisites: 17, 22, 35, 41.
-44. **44-thousand-plateaus: Deleuze & Guattari: A Thousand Plateaus.** The rhizome, strata and the
-    geology of morals, de/reterritorialisation, becomings, the refrain, nomadology and the war
-    machine, smooth and striated space, the machinic phylum. Objectives: O1, O11, O16.
-    Prerequisites: 33, 43.
+    process". Objectives: O1, O11. Prerequisites: 17, 22, 35, 44.
+47. **47-thousand-plateaus: Deleuze & Guattari: A Thousand Plateaus.** The rhizome, strata and the
+    geology of morals, de/reterritorialisation, becomings (including becoming-woman, and the
+    feminist critique from unit 40), the refrain, nomadology and the war machine, smooth and
+    striated space, the machinic phylum. Objectives: O1, O11, O16. Prerequisites: 33, 40, 41, 46.
 
-### Part X: Late capitalism
+### Part XI: Late capitalism
 
-45. **45-baudrillard: Baudrillard: Simulacra and Simulation.** Symbolic exchange, the orders of
+48. **48-baudrillard: Baudrillard: Simulacra and Simulation.** Symbolic exchange, the orders of
     simulacra, hyperreality, the precession of simulacra, fatal strategies. Objectives: O1, O12.
     Prerequisites: 02, 34.
-46. **46-jameson: Jameson: The Cultural Logic of Late Capitalism.** Mandel's late capitalism,
+49. **49-jameson: Jameson: The Cultural Logic of Late Capitalism.** Mandel's late capitalism,
     postmodernism as a periodising concept, pastiche, the waning of affect, cognitive mapping.
     Objectives: O1, O12. Prerequisites: 17, 28.
-47. **47-zizek: Žižek: Ideology, Hegel, Lacan.** *The Sublime Object of Ideology*, ideological
+50. **50-zizek: Žižek: Ideology, Hegel, Lacan.** *The Sublime Object of Ideology*, ideological
     fantasy, cynical reason, Žižek's Hegel. Objectives: O1, O12. Prerequisites: 15, 35, 36.
-48. **48-autonomia-berardi: Operaismo, Autonomia and Berardi.** Tronti and the "Copernican
+51. **51-autonomia-berardi: Operaismo, Autonomia and Berardi.** Tronti and the "Copernican
     inversion", Negri, the general intellect, 1977 and Radio Alice; Berardi on semiocapitalism,
     exhaustion and the slow cancellation of the future. Objectives: O1, O12. Prerequisites: 17,
-    44.
+    47.
 
-### Part XI: Land, Plant and the CCRU
+### Part XII: Land, Plant and the CCRU
 
-49. **49-land-early: Land I: Kant, Bataille and Machinic Desire.** Land's early essays ("Kant,
+52. **52-land-early: Land I: Kant, Bataille and Machinic Desire.** Land's early essays ("Kant,
     Capital and the Prohibition of Incest"), *The Thirst for Annihilation*, "Machinic Desire".
-    Objectives: O1, O13. Prerequisites: 13, 29, 43.
-50. **50-plant: Sadie Plant: Zeros + Ones and Cyberfeminism.** Ada Lovelace, weaving and the
-    Jacquard loom, Turing, the matrix, cyberfeminism and its relation to Irigaray. Objectives: O1,
-    O13. Prerequisites: 30, 31, 44.
-51. **51-ccru: The CCRU: Hyperstition, Numogram, Afrofuturism.** Warwick in the 1990s, jungle
-    and rave, hyperstition, the numogram and Lemurian time war, Kodwo Eshun's *More Brilliant than
-    the Sun* and Afrofuturism, and the non-Western material the CCRU draws on, read for what it
-    takes from it. Objectives: O1, O13. Prerequisites: 49, 50.
-52. **52-land-accelerationism: Land II: Meltdown and the Accelerationisms.** "Meltdown",
-    "Machinic Desire" revisited, capital as artificial intelligence, Land after Warwick, and the
-    accelerationisms that followed (left accelerationism, the *#Accelerate* manifesto, and the
-    critiques). Objectives: O1, O13. Prerequisites: 39, 48, 51.
+    Objectives: O1, O13. Prerequisites: 13, 29, 46.
+53. **53-plant: Sadie Plant: Zeros + Ones and Cyberfeminism.** Ada Lovelace, weaving and the
+    Jacquard loom, Turing, the matrix (Gibson's and the maternal), cyberfeminism; how Plant uses
+    Irigaray and how her position differs from Haraway's. Objectives: O1, O13, O17. Prerequisites:
+    30, 31, 40, 42, 47.
+54. **54-ccru: The CCRU: Hyperstition, Numogram, Afrofuturism.** Warwick in the 1990s, jungle
+    and rave, theory-fiction and hyperstition, the numogram and the Lemurian time war; the
+    esoteric sources the CCRU builds with (Kabbalah and gematria, set against the numogram;
+    Theosophy's Lemuria; Crowley and Austin Osman Spare); Kodwo Eshun's *More Brilliant than the
+    Sun* and Afrofuturism; and the non-Western material the CCRU draws on. All of this is read for
+    what the CCRU takes from its sources. Objectives: O1, O13, O18. Prerequisites: 41, 42, 52, 53.
+55. **55-land-accelerationism: Land II: Meltdown and the Accelerationisms.** "Meltdown",
+    "Machinic Desire" revisited, capital as artificial intelligence, Land after Warwick (including
+    his use of Braudel's distinction between markets and capitalism, and of Hayekian ideas of
+    spontaneous market order), and the accelerationisms that followed (left accelerationism, the
+    *#Accelerate* manifesto, and the critiques). Objectives: O1, O13. Prerequisites: 39, 51, 54.
 
-### Part XII: Fisher and the off-ramp
+### Part XIII: Fisher and the off-ramp
 
-53. **53-fisher-capitalist-realism: Fisher I: Capitalist Realism.** *Capitalist Realism*,
+56. **56-fisher-capitalist-realism: Fisher I: Capitalist Realism.** *Capitalist Realism*,
     reflexive impotence, mental health as politics, business ontology; Fisher's k-punk years and
-    CCRU roots. Objectives: O1, O13. Prerequisites: 36, 46, 52.
-54. **54-fisher-hauntology: Fisher II: Hauntology, the Weird, and Where to Go Next.** *Ghosts of
-    My Life* (hauntology, lost futures), *The Weird and the Eerie*, acid communism; a guided reading
-    list sequencing the primary texts. Objectives: O1, O13. Prerequisites: 53.
+    CCRU roots, including *Flatline Constructs*. Objectives: O1, O13. Prerequisites: 36, 42, 49,
+    55.
+57. **57-fisher-hauntology: Fisher II: Hauntology, the Weird, and Where to Go Next.** *Ghosts of
+    My Life* (hauntology from Derrida, lost futures), *The Weird and the Eerie* (Lovecraft and
+    others), acid communism; a guided reading list sequencing the primary texts. Objectives: O1,
+    O13, O18. Prerequisites: 37, 41, 56.
 
 ## Amendments
 
@@ -324,3 +359,13 @@ week.
   objectives O14 (Bergson), O15 (energy, entropy, evolution) and O16 (computation, cybernetics,
   information, Simondon), and widened O4, O6, O10, O11 and O12 to match. Unit 1 keeps its id and
   content.
+- 2026-12-05 · After a review of the plan (all fixes approved by the learner), expanded from 54 to
+  57 units. Added feminist theory (40: Beauvoir, Irigaray, Haraway), because Plant's cyberfeminism
+  depends on Irigaray and is read against Haraway, and feminist philosophy was otherwise absent.
+  Added a Fictions part (41: Lovecraft and Burroughs; 42: Ballard, Gibson and cyberpunk), because
+  the CCRU's theory-fiction, Land's "Meltdown", Plant's matrix and Fisher's thesis are built from
+  these sources. Added Western esoteric sources (Kabbalah and gematria, Theosophy, Crowley and
+  Spare) to the CCRU unit. Added *Specters of Marx* to the Derrida unit, since Fisher's hauntology
+  comes from it, and made it a prerequisite of the hauntology unit. Named Braudel and Hayek in the
+  Land II unit. Added objectives O17 (feminist theory) and O18 (fictions and esoteric sources).
+  Renumbered the unwritten units 40–54 as 43–57.
