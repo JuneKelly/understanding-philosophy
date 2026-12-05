@@ -49,7 +49,10 @@ Diagnostic, 2026-12-05 (answers in the learner's words where useful):
 
 ## Preferences
 
-- About 2 hours per week, one unit per week.
+- About 2 hours per week, one unit per week. In for the long haul: on 2026-12-05 asked for more
+  units and more material wherever that leads to greater understanding, and welcomed splitting
+  and expanding units (the plan went from 25 to 54 units). Wants science (thermodynamics,
+  information theory, cybernetics) and Bergson covered properly.
 - **Bias toward over-teaching** rather than under-teaching (learner's explicit request): fuller
   explanations, more worked examples, terms defined even if they may be familiar.
 - Mixed sources: commentary-led, with short primary passages read closely.
@@ -78,5 +81,8 @@ Diagnostic, 2026-12-05 (answers in the learner's words where useful):
 | O11 Deleuze and D&G | not started | Has dabbled in Deleuze (rusty) |
 | O12 Diagnoses of late capitalism | not started | |
 | O13 Reading the CCRU milieu | not started | Has dabbled in Fisher and Land (rusty) |
+| O14 Bergson | not started | |
+| O15 Energy, entropy, evolution | not started | |
+| O16 Computation, cybernetics, information, Simondon | not started | |
 
 ## Inquiry log
