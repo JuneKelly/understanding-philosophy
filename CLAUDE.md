@@ -59,6 +59,12 @@ the server after 30 minutes. Even the maximum ends it after 2 hours. When it sto
 learner in the terminal (the page can't show it). Restart it and re-arm the watcher only if the
 learner is still working.
 
+## Models
+
+The default model (Opus 5.5, high effort) writes and revises units. Spawn source-fetching,
+quotation-verification and search sub-agents with `model: "sonnet"` (Sonnet 5.5). Reviews of the
+plan or of unit content need judgment, so they keep the default model.
+
 ## Memory
 
 Use `_agent-memory.md` only for what doesn't belong in `learner.md` (about the learner), `plan.md`
