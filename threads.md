@@ -14,12 +14,13 @@ Status: `open`, `delivered (<unit> #<block>)`, or `moved → <unit> (reason)`.
 | 01 #c1-p48 | Reason vs the senses, appearance vs reality: Plato's version (Cave, Divided Line). | 02 | open |
 | 01 #c1-p05 | Explain "material cause" (Aristotle's four causes). | 03 | open |
 | 01 #c1-l04 | Aristotle's answer to Parmenides: "what is not" is ambiguous; potentiality vs actuality. | 03 | open |
+| 01 #c1-p50, #c1-chk7 | Aristotle's own reply to the Arrow: time isn't composed of indivisible moments (*Physics* VI.9–10; see sources.md). Unit 1 held this back so as not to give away check c1-chk7. | 03 | open |
 | 01 #c1-l04 | The atomists' void, inherited by Lucretius, and why Deleuze loves Lucretius. | 04 | open |
 | 01 #c1-p07 | The one and the many; "pluralism = monism". | 07, 47 | open |
 | 01 #c1-p45 | Leibniz names the principle of sufficient reason; tie back to Parmenides' "later rather than sooner". | 08 | open |
 | 01 #c1-p50 | Optional: the calculus and infinitesimals as the modern answer to Zeno's dichotomy (supertasks remain contested). | 08 | open |
 | 01 #c1-p48 | Reason vs the senses again: Descartes; Kant's phenomena/noumena. | 06, 11–12 | open |
-| 01 #c1-p36 | Nietzsche's Heraclitus (*Philosophy in the Tragic Age*, *Twilight*). | 18, 19 | open |
+| 01 #c1-p36 | Nietzsche's Heraclitus (*Philosophy in the Tragic Age*, *Twilight*), including his twist that even Heraclitus wronged the senses, which "do not lie at all". | 18, 19 | open |
 | 01 #c1-p51 | Bergson on Zeno and the "cinematographic" intellect. | 23 | open |
 | 01 #c1-g06 | Philosophy against doxa (Deleuze). | 44 | open |
 | 01 #c1-p54 | *Difference and Repetition* reverses the priority of identity over difference. | 44 | open |

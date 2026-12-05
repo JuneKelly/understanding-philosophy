@@ -26,7 +26,7 @@ So what is the claim? The Greek word in play is **archē** (plural *archai*). It
 
 Why does this count as philosophy rather than myth? The answer is not that Thales was right; nobody now thinks everything is water. Three features matter, and you'll see them in every unit of this course: {#c1-p07}
 
-- **One principle behind many appearances.** The world looks like an enormous variety of different things. The claim is that underneath, it's one kind of thing behaving in different ways. This "one and many" problem will come back in Plato, in Spinoza, and in Deleuze's slogan (in *A Thousand Plateaus*) that pluralism equals monism.
+- **One principle behind many appearances.** The world looks like an enormous variety of different things. The claim is that underneath, it's one kind of thing behaving in different ways. This "one and many" problem will come back in Plato, in Spinoza, and in what Deleuze and Guattari call their "magic formula": PLURALISM = MONISM.
 - **Explanation by nature, not by agents.** Water's behaviour is not the will of a god. Things happen because of what the stuff is.
 - **Open to argument.** Thales's answer could be criticised, and was, by his own successors. The Milesians argued with each other and offered reasons. A myth is retold. A theory is contested. {#c1-l01}
 
@@ -99,9 +99,9 @@ Reconstruct this argument as numbered premises and a conclusion, supplying any h
 
 > We step and do not step into the same rivers; we are and are not. {#c1-q03}
 
-Source: Burnet, ch. 3, §65, fragments 41–42 and 81 (roughly DK B12, B91 and B49a). {#c1-p22}
+Source: Burnet, ch. 3, §65, fragments 41–42 and 81 (DK B12 and B49a; DK B91 is a shorter version of the first, preserved by Plutarch). {#c1-p22}
 
-These are the source of the slogan *panta rhei*, "everything flows", though the slogan itself isn't in any fragment. Plato reports Heraclitus as saying that everything gives way and nothing stays fixed (*Cratylus* 402a). One of Heraclitus's followers, Cratylus, went further: according to Aristotle (*Metaphysics* IV.5), he concluded you can't step into the same river even *once*, and in the end refused to say anything, merely moving his finger, since by the time a word is spoken its object has changed. {#c1-p23}
+These are the source of the slogan *panta rhei*, "everything flows", though the slogan itself isn't in any fragment. In Plato's *Cratylus* (around 402a–b), Socrates sums Heraclitus up as saying that everything moves on and nothing stays (*panta chōrei kai ouden menei*), and calls him the philosopher "who cannot walk twice in the same stream" (Jowett's translation). One of Heraclitus's followers, Cratylus, went further: according to Aristotle (*Metaphysics* IV.5), he concluded you can't step into the same river even *once*, and in the end refused to say anything, merely moving his finger, since by the time a word is spoken its object has changed. {#c1-p23}
 
 But look again at the first river fragment. Notice the plural "rivers", and notice who stays constant: *you* step into the "same rivers" and fresh waters flow onto you. The river *is* the same river. What changes is the water. One way to read this is that a river is not a lump of stuff at all. It's a *pattern* that persists only *because* its material keeps changing. Stop the flow and you don't have the same river any more. You have a lake, or a ditch. {#c1-p24}
 
@@ -128,7 +128,7 @@ Notice also the words "exchange" and "measures". When fire turns into other thin
 
 > Though this Word is true evermore, yet men are as unable to understand it when they hear it for the first time [...] {#c1-q07}
 
-Source: Burnet, ch. 3, §65, fragments 1 and 2 (approximately DK B50 and B1). The ellipsis is mine. {#c1-p29}
+Source: Burnet, ch. 3, §65, fragments 1 and 2 (DK B50 and B1). The ellipsis is mine. {#c1-p29}
 
 :::gloss {#c1-g04 for=c1-q06}
 **Logos** is one of the hardest words in Greek to translate. Burnet renders it "Word". It also means account, reason, proportion, ratio, and argument. It's the root of "logic" and of the "-logy" in "biology". For Heraclitus it seems to be both what he says (his account) and what his account is *of*: the rational structure or measure of the world. Christian theology later took the word over ("In the beginning was the Word", John 1:1), which is one reason Burnet chose "Word". Don't import that later meaning here.
@@ -156,7 +156,7 @@ The structure of things is not on the surface. You have to work to see that the 
 
 ### Forward: Heraclitus and the CCRU milieu {#c1-h9}
 
-Keep Heraclitus in mind; he'll come back in force. Nietzsche admired him above all other philosophers: in *Twilight of the Idols* ("'Reason' in Philosophy", §2) he exempts Heraclitus from his attack on philosophers and says Heraclitus was right that "being" is an empty fiction. Deleuze, reading Nietzsche, takes Heraclitus as the great thinker of becoming. D&G's whole vocabulary of *flows*, of identities as temporary stabilisations of processes, and of tension and intensity, is Heraclitean in spirit. When Land later writes about capital as a fire that consumes every stable form, the image is very old. {#c1-p36}
+Keep Heraclitus in mind; he'll come back in force. Nietzsche admired him above all other philosophers. In *Twilight of the Idols* ("'Reason' in Philosophy", §2) he exempts Heraclitus from his attack on philosophers who distrust the senses, and says Heraclitus "will remain eternally right" in declaring that Being is "an empty illusion". He adds a twist: even Heraclitus did the senses an injustice, because the senses "do not lie at all". (Quoted from an older public-domain English translation that doesn't name its translator.) Deleuze, reading Nietzsche, takes Heraclitus as the great thinker of becoming. D&G's whole vocabulary of *flows*, of identities as temporary stabilisations of processes, and of tension and intensity, is Heraclitean in spirit. When Land later writes about capital as a fire that consumes every stable form, the image is very old. {#c1-p36}
 
 :::check {#c1-chk3 objective=O2}
 Explain the difference between the "radical flux" and the "unity-in-change" readings of Heraclitus in your own words. Then choose one fragment above (not the first river fragment) and argue that it supports one reading better than the other.
@@ -236,7 +236,7 @@ In your own words, explain the "later rather than sooner" argument. Does it depe
 Parmenides' student **Zeno** of Elea took the obvious objection ("but things obviously move!") and turned it around. His strategy was **reductio ad absurdum**, "reduction to absurdity": assume your opponent's position, and show that it leads to a contradiction or an absurdity. If assuming motion is real leads to absurd consequences, then by reductio motion is not real. Zeno's own book is lost. These versions come from Aristotle's discussion in *Physics* VI.9. {#c1-p49}
 
 - **The Dichotomy (or Racecourse).** To run the length of a racecourse, you must first reach the halfway point. Before that you must reach the quarter point, before that the eighth, and so on forever. So to move any distance you must complete infinitely many tasks in a finite time, which is impossible. So you can never start moving.
-- **Achilles and the tortoise.** Give a tortoise a head start, and swift Achilles can never catch it. By the time he reaches where it was, it has moved on a little; by the time he reaches *that* point, it has moved on again; and so on forever.
+- **Achilles and the tortoise.** Give a tortoise a head start, and swift Achilles can never catch it. (Aristotle says only that "the quickest runner can never overtake the slowest"; the tortoise came later.) By the time he reaches where it was, it has moved on a little; by the time he reaches *that* point, it has moved on again; and so on forever.
 - **The Arrow.** At any single instant, a flying arrow occupies a space exactly its own size. At that instant it is not moving, since there's no time in an instant for it to move in. But the flight is made up of instants. So at every instant the arrow is at rest, and the "moving" arrow never moves. {#c1-l03}
 
 :::gloss {#c1-g07 for=c1-l03}
@@ -245,7 +245,7 @@ Parmenides' student **Zeno** of Elea took the obvious objection ("but things obv
 
 How should we respond? The standard modern answer to the first two uses mathematics developed in the 17th to 19th centuries. An infinite series can have a finite sum (1/2 + 1/4 + 1/8 + … = 1), so infinitely many shrinking stretches can be crossed in a finite time. But philosophers disagree about whether that settles it. Some say the mathematics shows *that* the sum is finite, but not *how* anyone can actually complete an infinite sequence of acts. This is the debate about "supertasks". The arrow is different again. It challenges the idea that motion can be built up out of motionless instants at all. {#c1-p50}
 
-**Forward tie.** Around 1900 the French philosopher Henri Bergson argued that Zeno's paradoxes arise from a mistake: treating movement as a series of positions, like frames of film, when movement is an indivisible, continuous becoming that can't be rebuilt from frozen snapshots. Deleuze takes this over from Bergson (*Bergsonism*, 1966; *Cinema 1*, 1983). Bergson gets a unit of his own (unit 23). So the Arrow sits near the root of Deleuze's insistence that becoming is primary and fixed states are abstractions cut out of it. {#c1-p51}
+**Forward tie.** In *Creative Evolution* (1907) the French philosopher Henri Bergson argued that Zeno's paradoxes arise from a mistake built into ordinary thinking, which he called its "cinematographical" mechanism: treating movement as a series of positions, like frames of film. Every attempt to rebuild change out of states, he says, "implies the absurd proposition, that movement is made of immobilities" (ch. 4, trans. Arthur Mitchell, 1911, p. 308). For Bergson, movement is an indivisible, continuous becoming that can't be rebuilt from frozen snapshots. Deleuze takes this over from Bergson (*Bergsonism*, 1966; *Cinema 1*, 1983). Bergson gets a unit of his own (unit 23). So the Arrow sits near the root of Deleuze's insistence that becoming is primary and fixed states are abstractions cut out of it. {#c1-p51}
 
 :::check {#c1-chk7 objective=O1}
 Reconstruct the Arrow as a reductio: what is assumed, what absurdity follows, what's concluded? Then say where you'd resist. Is it the premise that an instant contains no motion, or the premise that a flight is "made up of" instants? Explain how Bergson's objection fits in.
@@ -262,7 +262,7 @@ Put the two great figures side by side: {#c1-p52}
 | Plurality | Many, held together by strife | Only one |
 | The senses | Show real change (but nature hides its structure) | Deceive |
 | How we know | Grasp the *logos*, the measure in the flux | Pure reason, deduction |
-| Image | The river, the bow | A well-rounded sphere (Parmenides' own comparison, later in fragment 8) | {#c1-t01}
+| Image | The river, the bow | "The mass of a rounded sphere" (Parmenides' own comparison, fragment 8, line 43, in Burnet's translation) | {#c1-t01}
 
 This gives later philosophy a dilemma. Our senses show change and plurality everywhere. But Parmenides offers a seemingly valid argument that change is impossible, and Zeno adds more. Every major philosopher of the next two centuries tries to save the appearances, to make room for change, without simply ignoring the argument. {#c1-p53}
 

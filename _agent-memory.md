@@ -15,9 +15,10 @@ Date every entry, and remove entries once they're resolved or stale.
 
 ## Open items
 
-- 2026-12-05 · Unit 1's unverified references (listed in `sources.md`) haven't been checked. The
-  learner was offered a check and didn't take it up. Check them when convenient, especially before
-  reusing any of them.
+- 2026-12-05 · Unit 1's references were checked at the learner's request. Four corrections went
+  into the unit before the learner read it: DK B91, the sphere wording, Nietzsche's "empty
+  illusion" (not "fiction"), and Aristotle's Achilles has no tortoise. Three small items remain
+  unverified (see `sources.md`).
 - 2026-12-05 · The title changed to "Cybernetic Philosophy: From Heraclitus to Hyperstition", but
   the folder is still `understanding-philosophy`. The learner may rename it between sessions.
 - 2026-12-05 · The plan review was done by a sub-agent. The Haraway material (unit 40) and the
@@ -27,8 +28,10 @@ Date every entry, and remove entries once they're resolved or stale.
 ## zimone gaps
 
 - 2026-12-05 · The serving reference says to start the server with `run_in_background` but gives
-  no `timeout`. The default (30 minutes) killed the server mid-session. It should say to use
-  `timeout: 7200000` and to restart when the server is killed. The workaround is in `CLAUDE.md`.
+  no `timeout`. The default (30 minutes) killed the server mid-session. Even the maximum,
+  `timeout: 7200000`, ends it after 2 hours, and the harness then advises against restarting.
+  Since the server's life is tied to the harness's background-task limit, zimone may need a
+  detached server, or a documented restart routine. The workaround is in `CLAUDE.md`.
 - 2026-12-05 · The serving reference's `unit_state` steps review `learner.md` and `plan.md`, but
   not the previous unit, so set-ups and promises made in a unit's text can be missed. This
   workbook works around it with `threads.md`.

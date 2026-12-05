@@ -13,6 +13,11 @@ reusing. "Verified" means the wording was read from the source text in the sessi
   are not usable for quotation. To quote later sections, fetch again and ask for the specific
   passage.
 - When a quotation was joined from two separately returned pieces, it's flagged below as **joined**.
+- Fetch agents often get a model summary for the unread part of a long page, and these summaries
+  have contradicted the verbatim text (claiming passages were absent when they weren't). Tell
+  agents to rely only on verbatim text.
+- No PDF tools are installed locally (`pdftotext` and `pdftoppm` are missing). PDFs with custom font
+  encodings can't be read. Prefer HTML or plain-text sources.
 
 ## Known-good editions
 
@@ -49,14 +54,42 @@ Verified 2026-12-05 (via a web-fetch sub-agent reading the Wikisource text verba
 | c1-q15 | Fragment 8, lines 8 and 10, with ellipsis | Burnet §85 fr. 8 |
 | c1-p46 | "Nor is it divisible, since it is all alike," and "it is wholly continuous; for what is, is in contact with what is." | Burnet §85 fr. 8, lines 24–26 |
 
-**Unverified (from memory; check before relying on them or reusing them):**
+The three **joined** quotations (c1-q09, c1-q13, c1-q14) were re-checked on 2026-12-05. Each is
+continuous in Burnet; only footnote markers come between the pieces.
 
-- Diels–Kranz numbers given alongside Burnet's (c1-p22, p26, p29, p31, p34, p40, p43).
-- Plato, *Cratylus* 402a (Heraclitus: everything gives way), c1-p23.
-- Aristotle, *Metaphysics* IV.5 (Cratylus moving his finger), c1-p23.
-- Aristotle, *Physics* VI.9 (Zeno's arguments), c1-p49.
-- Nietzsche, *Twilight of the Idols*, "'Reason' in Philosophy" §2 (Heraclitus right that being is
-  an empty fiction; paraphrased), c1-p36.
-- D&G's "pluralism = monism" in *A Thousand Plateaus*, c1-l01.
-- Parmenides comparing Being to a well-rounded sphere, later in fr. 8, c1-t01.
-- Dates: *Bergsonism* 1966, *Cinema 1* 1983, *Difference and Repetition* 1968 (c1-p51, c1-p54).
+Further references verified on 2026-12-05 (the unit was corrected where they differed):
+
+| Block | Claim | Verified against |
+|---|---|---|
+| c1-p22, p26, p29, p31, p34 | DK numbers for Heraclitus: B12, B49a, B90, B30, B50, B1, B60, B51, B53, B123. Burnet's fr. 41–42 is DK B12; DK B91 is Plutarch's shorter variant. (The unit first said "B12, B91"; corrected.) | https://en.wikisource.org/wiki/Fragments_of_Heraclitus_(annotated) (labels each Burnet fragment with its DK number) and https://en.wikiquote.org/wiki/Heraclitus |
+| c1-p40, p43 | DK numbers for Parmenides: Burnet's (4, 5) = DK B2 and B3; (8) = DK B8 | https://en.wikiquote.org/wiki/Parmenides |
+| c1-t01 | Sphere: "like the mass of a rounded sphere", fr. 8 line 43 (Burnet §86 cites "fr. 8, 43"). (The unit first said "well-rounded sphere"; corrected.) | Burnet, Parmenides chapter |
+| c1-p23 | *Cratylus*: Socrates on Heraclitus, "that antediluvian philosopher who cannot walk twice in the same stream" (Jowett); *panta chōrei kai ouden menei* attributed to Socrates in the *Cratylus*. | Jowett, https://www.gutenberg.org/cache/epub/1616/pg1616.txt ; https://en.wikipedia.org/wiki/Panta_rhei_(doctrine) |
+| c1-p23 | Aristotle, *Metaphysics* IV.5: Cratylus "only moved his finger" and thought one could not step into the same river "even once" (Ross). | https://classics.mit.edu/Aristotle/metaphysics.mb.txt (Book IV, Part 5) |
+| c1-p49, c1-l03 | Aristotle, *Physics* VI.9: Zeno's four arguments; Achilles is "the quickest runner can never overtake the slowest" (no tortoise; the unit now says so). Aristotle rejects the arrow because "time is not composed of indivisible moments". | Hardie and Gaye, https://classics.mit.edu/Aristotle/physics.6.vi.html |
+| c1-p36 | Nietzsche, *Twilight*, "'Reason' in Philosophy" §2: "But in declaring that Being was an empty illusion, Heraclitus will remain eternally right"; "Even Heraclitus did an injustice to the senses"; the senses "do not lie at all". The translator isn't named on the page. (The unit first said "empty fiction"; corrected.) | https://americanliterature.com/author/friedrich-nietzsche/book/twilight-of-the-idols-and-the-antichrist/twilight-reason-in-philosophy |
+| c1-p51 | Bergson, *Creative Evolution* (1907; trans. Mitchell 1911), ch. 4: "the mechanism of our ordinary knowledge is of a cinematographical kind" (p. 306); Zeno's arguments "have no other meaning"; reconstituting change from states "implies the absurd proposition, that movement is made of immobilities" (p. 308). | https://gutenberg.org/files/26163/26163-h/26163-h.htm |
+| c1-p51, c1-p54 | *Bergsonism* 1966; *Difference and Repetition* 1968. | https://en.wikipedia.org/wiki/Gilles_Deleuze and https://en.wikipedia.org/wiki/Henri_Bergson (verbatim text) |
+
+**Still not fully verified:**
+
+- *Cratylus*: the exact Stephanus number. The unit says "around 402a–b". Wikipedia's *Cratylus*
+  article cites 402b for the adjacent Rhea/Cronus passage, and the Jowett text has no Stephanus
+  numbers.
+- *Cinema 1*, 1983: from a model summary of Wikipedia's works table, not verbatim text.
+- "PLURALISM = MONISM": only a secondary source (a Taylor & Francis chapter, seen in search
+  results) attributes the "magic formula … PLURALISM = MONISM" to D&G. Which book it's in is
+  unconfirmed. The unit no longer names the book. Four attempts on the primary text failed: the
+  Warwick "Rhizome" PDF uses a custom font encoding, the alternative host doesn't resolve, and
+  there are no PDF tools locally.
+
+## For later units (verified 2026-12-05)
+
+- **Unit 23 (Bergson):** *Creative Evolution* ch. 3, pp. 241–244 (Mitchell): "It is otherwise with
+  the second principle of thermodynamics"; it is "the most metaphysical of the laws of physics"
+  (p. 243). The law of the degradation of energy "expresses the fact that all physical changes
+  have a tendency to be degraded into heat". He names Clausius's entropy. Ch. 4, pp. 308–313: the
+  full discussion of Zeno (the arrow, Achilles), including "all movement is articulated inwardly"
+  (p. 311). Same Gutenberg URL as above.
+- **Unit 3 (Aristotle):** *Physics* VI.9–10 rejects the arrow because time is not made of moments,
+  "just as a line is not composed of points". Same MIT URL as above.

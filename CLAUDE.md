@@ -55,8 +55,9 @@ but not the files marked † below. Read those yourself before writing or revisi
 
 Follow the zimone serving reference, with one workaround until the plugin is fixed. Start
 `zimone serve` with `run_in_background: true` **and `timeout: 7200000`**. The default timeout kills
-the server after 30 minutes. If it's killed anyway, restart it, re-arm the watcher, and tell the
-learner on the page.
+the server after 30 minutes. Even the maximum ends it after 2 hours. When it stops, tell the
+learner in the terminal (the page can't show it). Restart it and re-arm the watcher only if the
+learner is still working.
 
 ## Memory
 
