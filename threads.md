@@ -1,0 +1,27 @@
+# Threads: set-ups and pay-offs
+
+What each written unit promises later units. Before writing a unit, deliver every **open** row
+whose pay-off is that unit, or move it and say why. After writing a unit, add its new promises and
+mark delivered rows. The course-level through-lines are in `plan.md`.
+
+Status: `open`, `delivered (<unit> #<block>)`, or `moved → <unit> (reason)`.
+
+| Set up in | Promise | Pay-off | Status |
+|---|---|---|---|
+| 01 #c1-p20, #c1-l04, #c1-chk8 | Plato accepts the diagnostic's hidden premise P2 ("knowledge is only possible of what does not change"). Show how the Forms follow from it. | 02 | open |
+| 01 #c1-p20 | Correct the learner's spatial picture of the Forms ("a true TRIANGLE somewhere in the void"; see learner.md). | 02 | open |
+| 01 #c1-l02, #c1-p23 | Plato's radical-flux reading of Heraclitus becomes his account of the sensible world (Cratylus, Theaetetus). | 02 | open |
+| 01 #c1-p48 | Reason vs the senses, appearance vs reality: Plato's version (Cave, Divided Line). | 02 | open |
+| 01 #c1-p05 | Explain "material cause" (Aristotle's four causes). | 03 | open |
+| 01 #c1-l04 | Aristotle's answer to Parmenides: "what is not" is ambiguous; potentiality vs actuality. | 03 | open |
+| 01 #c1-l04 | The atomists' void, inherited by Lucretius, and why Deleuze loves Lucretius. | 04 | open |
+| 01 #c1-p07 | The one and the many; "pluralism = monism". | 07, 47 | open |
+| 01 #c1-p45 | Leibniz names the principle of sufficient reason; tie back to Parmenides' "later rather than sooner". | 08 | open |
+| 01 #c1-p50 | Optional: the calculus and infinitesimals as the modern answer to Zeno's dichotomy (supertasks remain contested). | 08 | open |
+| 01 #c1-p48 | Reason vs the senses again: Descartes; Kant's phenomena/noumena. | 06, 11–12 | open |
+| 01 #c1-p36 | Nietzsche's Heraclitus (*Philosophy in the Tragic Age*, *Twilight*). | 18, 19 | open |
+| 01 #c1-p51 | Bergson on Zeno and the "cinematographic" intellect. | 23 | open |
+| 01 #c1-g06 | Philosophy against doxa (Deleuze). | 44 | open |
+| 01 #c1-p54 | *Difference and Repetition* reverses the priority of identity over difference. | 44 | open |
+| 01 #c1-p51 | Deleuze's *Cinema 1* builds on Bergson's theses on movement. | 23 or 43 | open |
+| 01 #c1-p36 | Land's capital as a fire consuming every stable form. | 52, 55 | open |

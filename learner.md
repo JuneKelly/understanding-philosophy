@@ -53,6 +53,8 @@ Diagnostic, 2026-12-05 (answers in the learner's words where useful):
   units and more material wherever that leads to greater understanding, and welcomed splitting
   and expanding units (the plan went from 25 to 54 units, then to 57 after a review). Wants science (thermodynamics,
   information theory, cybernetics) and Bergson covered properly.
+- The two-hour weekly budget is a guide, not a limit (learner, 2026-12-05). Let unit length
+  follow the material, but note feedback about pacing here.
 - **Bias toward over-teaching** rather than under-teaching (learner's explicit request): fuller
   explanations, more worked examples, terms defined even if they may be familiar.
 - Mixed sources: commentary-led, with short primary passages read closely.

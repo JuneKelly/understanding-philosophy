@@ -347,6 +347,41 @@ over a year at one unit a week.
     others), acid communism; a guided reading list sequencing the primary texts. Objectives: O1,
     O13, O18. Prerequisites: 37, 41, 56.
 
+## Through-lines
+
+Threads that run across many units. When writing a unit on a thread, call back to its earlier
+stations and set up the later ones. Unit-level set-ups and pay-offs are tracked in `threads.md`.
+
+- **Being vs becoming.** Parmenides vs Heraclitus, and the long reversal of the ranking of
+  identity over process: 01, 02, 03, 19, 23, 33, 44, 47.
+- **Univocity and immanence.** One sense of being; no transcendent ground: 05, 07, 19, 43, 44, 47.
+- **Sufficient reason and ground.** From "why later rather than sooner?" to Deleuze's
+  groundlessness: 01, 08, 11, 44.
+- **Appearance and reality, and the limits of knowledge.** 01, 02, 06, 09, 10, 11, 12, 48.
+- **Platonism and the simulacrum.** Copies, simulacra, the "reversal of Platonism",
+  hyperreality: 02, 44, 45, 48.
+- **Form, matter and individuation.** Hylomorphism and its critics: 03, 33, 47.
+- **The subject and its dismantling.** 06, 10, 11, 14, 19, 22, 24, 25, 35, 38, 46.
+- **Dialectic and its enemies.** Hegel, his materialist inversion, and the anti-Hegelians: 15, 16,
+  29, 43, 44, 50.
+- **Desire: lack or production.** 07, 22, 29, 35, 39, 46, 52.
+- **Energy, entropy, information.** Heraclitus's fire, eternal return and heat death, the death
+  drive, Bergson's answer, Bataille's solar economy, negentropy, Land: 01, 19, 20, 22, 23, 29, 32,
+  47, 52.
+- **Machines, feedback and capital as process.** Descartes's mechanism, Leibniz's calculating
+  machine, Marx's machines, Turing, cybernetics, the axiomatic, acceleration: 06, 08, 17, 30, 31,
+  46, 51, 55.
+- **Control.** Burroughs, Deleuze's societies of control, Fisher: 38, 41, 47, 56.
+- **The Outside, the weird and the eerie.** The noumenon and the sublime, Bataille, Lovecraft,
+  Land, the CCRU, Fisher: 12, 13, 29, 41, 52, 54, 57.
+- **Time and lost futures.** Zeno, time as a form of intuition, duration, the syntheses of time,
+  spectres, the slow cancellation of the future, time war, hauntology: 01, 11, 23, 37, 44, 51, 54,
+  57.
+- **Fiction becoming real.** Myth vs theory, simulation, the *Necronomicon*, theory-fiction,
+  hyperstition: 01, 41, 42, 48, 54.
+- **Feminism and the machine.** 40, 42, 47, 53.
+- **Analytic and continental.** 24, 25, 26, 27, with callbacks in 37.
+
 ## Amendments
 
 - 2026-12-05 · Expanded from 25 to 54 units at the learner's request. They want more units and
