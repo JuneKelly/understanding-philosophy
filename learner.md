@@ -1,0 +1,82 @@
+# Learner
+
+## Motivation
+
+The real target is the CCRU milieu: Nick Land, Sadie Plant and the CCRU writings, Deleuze &
+Guattari, Mark Fisher, and the thinkers around them. The learner knows that reading them well takes
+a grounding in Western philosophy and practice in thinking philosophically, not just a map of who
+said what. Every unit should tie its figures forward to where D&G, Fisher and the CCRU pick them up.
+
+## Goals
+
+- A real grounding in the Western canon, weighted toward the lineage that feeds continental
+  thought.
+- Practice in reconstructing and assessing arguments.
+- Enough analytic philosophy to understand the analytic/continental divide.
+- To read CCRU-milieu texts with understanding, and leave with a guided reading list.
+
+## Starting point
+
+Diagnostic, 2026-12-05 (answers in the learner's words where useful):
+
+- **Presocratics:** recalls Heraclitus and fire. Guessed (and flagged as a guess) that Parmenides
+  said "all is water", which was Thales. Doesn't yet know Parmenides' denial of change or the
+  being/becoming opposition. Treat as new material.
+- **Plato:** has the popular picture: a Form is an ideal "template", a true TRIANGLE "somewhere in
+  the void" of which real triangles are shadows. Thinks Forms were "required for objects to exist
+  and be understood", which is half right. Unit 2 should correct the spatial picture (Forms are not
+  anywhere) and give the actual arguments (knowledge needs stable objects; one over many).
+- **Aristotle:** has met the vocabulary (substance, potentiality/actuality, four causes) but is
+  "wooly" on it.
+- **Descartes:** sees the cogito's foundational role ("there must be an 'I' doing the thinking").
+  Didn't set it out as an argument from doubt and gave no objection. Their "there must be an I"
+  is the very step Lichtenberg's objection targets, so use it in unit 6.
+- **Spinoza:** gets the verbal identity of God and Nature but not yet substance monism.
+- **Hume:** said causality "seems to be baked into the way we experience things, so we would
+  struggle to find the justification in experience." That is closer to Kant's answer than Hume's
+  problem. Hume: we never perceive necessary connection, only constant conjunction, and the causal
+  principle is neither true by definition nor provable from experience without circularity. This
+  matches the Kant workbook's diagnostic (a loose grasp of Hume). Unit 8 must sharpen it, and unit 9
+  should show Kant turning "baked in" into a thesis.
+- **Argument practice:** good instinct. Rejected "everything changes, so nothing can be known"
+  because no link is drawn between change and knowing, and offered a counterexample (we know of
+  things that have changed). Didn't state the hidden premise ("knowledge requires unchanging
+  objects"), which happens to be Plato's premise. Use this in units 1–2.
+- **Later figures:** has dabbled in Marx, Nietzsche, Deleuze, Fisher and Land, but is "very rusty".
+- Evidence from the sibling `../kant` workbook (2026-11-15): knows that *a priori* means
+  independent of experience; questions terminology and presuppositions closely (what a judgment
+  or a concept is, whether a concept is an abstraction).
+
+## Preferences
+
+- About 2 hours per week, one unit per week.
+- **Bias toward over-teaching** rather than under-teaching (learner's explicit request): fuller
+  explanations, more worked examples, terms defined even if they may be familiar.
+- Mixed sources: commentary-led, with short primary passages read closely.
+- Tone: clear and conversational, with technical terms introduced as needed. Flag where a
+  philosopher's usage is idiosyncratic, and define terms up front with concrete examples.
+- Active learning: heavy, with a check after every section. Include checks that ask the learner to
+  reconstruct or assess an argument, not just explain a view.
+- Non-Western material: only where the CCRU milieu actually draws on it, as sections within later
+  units.
+- Kant is covered fully here; the `../kant` workbook stays separate and isn't a prerequisite.
+
+## Objectives
+
+| Objective | Status | Evidence |
+|---|---|---|
+| O1 Reconstruct and assess arguments | emerging | Diagnostic Q6: spotted the missing link, gave a counterexample, didn't name the hidden premise |
+| O2 Being/becoming; Plato and Aristotle | emerging | Diagnostic: popular picture of the Forms; Aristotle's terms known only loosely; Parmenides unknown |
+| O3 Hellenistic schools; analogy vs univocity | not started | |
+| O4 Rationalism vs empiricism | emerging | Diagnostic: cogito's role grasped; Spinoza only verbally; Hume blurred toward Kant |
+| O5 Kant's critical turn | not started | Kant workbook: knows the meaning of *a priori* |
+| O6 Hegel and Marx | not started | Has dabbled in Marx (rusty) |
+| O7 Nietzsche and Bataille | not started | Has dabbled in Nietzsche (rusty) |
+| O8 Freud and Lacan | not started | |
+| O9 Phenomenology, analytic turn, the divide | not started | |
+| O10 Structuralism and its critics; Frankfurt School | not started | |
+| O11 Deleuze and D&G | not started | Has dabbled in Deleuze (rusty) |
+| O12 Diagnoses of late capitalism | not started | |
+| O13 Reading the CCRU milieu | not started | Has dabbled in Fisher and Land (rusty) |
+
+## Inquiry log

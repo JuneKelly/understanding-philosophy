@@ -1,0 +1,32 @@
+{
+  "zimone_format": 1,
+  "title": "Understanding Philosophy",
+  "subtitle": "From the Presocratics to the CCRU",
+  "units": [
+    { "id": "01-being-and-becoming", "title": "Being and Becoming: The Presocratics" },
+    { "id": "02-plato", "title": "Socrates, Plato and the Forms" },
+    { "id": "03-aristotle", "title": "Aristotle: Substance, Cause and Potential" },
+    { "id": "04-hellenistic", "title": "Stoics, Epicureans and Sceptics" },
+    { "id": "05-medieval", "title": "God and Being: Analogy, Univocity, Nominalism" },
+    { "id": "06-descartes", "title": "Descartes: Doubt, the Cogito and Dualism" },
+    { "id": "07-spinoza", "title": "Spinoza (and Leibniz): Substance, Affect, Power" },
+    { "id": "08-empiricism", "title": "Locke, Berkeley, Hume: Experience and Its Limits" },
+    { "id": "09-kant-critical-turn", "title": "Kant I: The Critical Turn" },
+    { "id": "10-kant-understanding", "title": "Kant II: Categories, Limits and Illusions" },
+    { "id": "11-kant-freedom-judgment", "title": "Kant III: Freedom, Duty and Judgment" },
+    { "id": "12-hegel", "title": "Hegel: Dialectic, Negation, Spirit" },
+    { "id": "13-marx", "title": "Marx: Labour, Value, Capital" },
+    { "id": "14-nietzsche", "title": "Schopenhauer, Nietzsche, Bataille" },
+    { "id": "15-freud", "title": "Freud: The Unconscious and the Drives" },
+    { "id": "16-phenomenology", "title": "Phenomenology and Existentialism" },
+    { "id": "17-analytic-turn", "title": "The Analytic Turn and the Great Divide" },
+    { "id": "18-critical-theory", "title": "The Frankfurt School" },
+    { "id": "19-structuralism", "title": "Structuralism, Lacan, Althusser" },
+    { "id": "20-post-structuralism", "title": "Derrida, Foucault, Lyotard" },
+    { "id": "21-deleuze-difference", "title": "Deleuze: Difference and Repetition" },
+    { "id": "22-deleuze-guattari", "title": "Deleuze & Guattari: Capitalism and Schizophrenia" },
+    { "id": "23-late-capitalism", "title": "Baudrillard, Jameson, Žižek, Berardi" },
+    { "id": "24-ccru", "title": "Land, Plant and the CCRU" },
+    { "id": "25-fisher-off-ramp", "title": "Mark Fisher, and Where to Go Next" }
+  ]
+}
