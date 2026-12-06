@@ -229,6 +229,10 @@ And there's a second, separate argument in the line about "later rather than soo
 
 The same style of reasoning yields the rest of fragment 8. What is cannot be divided, since dividing it would need gaps of what-is-not. Burnet's translation has "Nor is it divisible, since it is all alike," and "it is wholly continuous; for what is, is in contact with what is." It cannot move, since there's no empty place (no what-is-not) to move into. It is one, since two things would need something that is not between them to keep them apart. What is, then, is single, whole, unchanging, motionless and timeless: "now it is, all at once". Later writers called it "the One". {#c1-p46}
 
+:::gloss {#c1-g10 for=c1-p46}
+**The One and the block universe.** Modern physics has a view that sounds similar: the *block universe* (or *eternalism*), usually motivated by relativity. On this view past, present and future events are all equally real, parts of one four-dimensional whole, and the moving "now" is a feature of our perspective. The difference matters: the block has parts and variety (a candle tall at one time, short at a later one), so change survives as difference along the time dimension. Parmenides' One is "all alike", with no parts and no differences at all. The block gets rid of the *passage* of time; Parmenides gets rid of change and plurality altogether. Bergson (unit 23) attacks the block picture as a "spatialising" of time.
+:::
+
 ### The senses lie {#c1-h12}
 
 But the senses plainly show us many things, moving and changing. Parmenides' answer is that the senses deceive us. The second half of the poem, the "Way of Opinion" (*doxa*), describes the world as mortals believe it to be, full of light and night, birth and death, and the goddess presents it as a deceptive account. (Why Parmenides bothered to write it is another long-standing puzzle.) {#c1-p47}

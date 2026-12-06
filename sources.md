@@ -93,3 +93,16 @@ Further references verified on 2026-12-05 (the unit was corrected where they dif
   (p. 311). Same Gutenberg URL as above.
 - **Unit 3 (Aristotle):** *Physics* VI.9–10 rejects the arrow because time is not made of moments,
   "just as a line is not composed of points". Same MIT URL as above.
+
+## Cited from memory in page replies (unverified; not in unit text)
+
+Replies to the learner sometimes cite works from memory. These aren't unit quotations, but verify
+them before any unit relies on them.
+
+- 2026-12-06, t10: Aristotle, *Metaphysics* I.6. Plato took the flux of sensibles from Cratylus
+  and definitions from Socrates, which led to the Forms. Paraphrased; due in unit 2 (see threads.md).
+- 2026-12-06, t21: Bergson and Einstein met at the Société française de philosophie in 1922.
+  Date from memory; due in unit 23.
+- 2026-12-06, t23: Plato on Parmenides as "venerable and awesome", *Theaetetus* 183e. Wording put in
+  quotation marks from memory (it matches the Levett/Burnyeat rendering as I recall it); Jowett's
+  public-domain wording differs. Fetch Jowett before using it in unit 2.

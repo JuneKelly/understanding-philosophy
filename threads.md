@@ -25,6 +25,7 @@ Status: `open`, `delivered (<unit> #<block>)`, or `moved → <unit> (reason)`.
 | 01 #c1-p36 | Nietzsche's Heraclitus (*Philosophy in the Tragic Age*, *Twilight*), including his twist that even Heraclitus wronged the senses, which "do not lie at all". | 18, 19 | open |
 | 01 #c1-p51 | Bergson on Zeno and the "cinematographic" intellect. | 23 | open |
 | 01 #c1-g06 | Philosophy against doxa (Deleuze). | 44 | open |
+| 01 #c1-g10 (and reply in t21) | The block universe as a spatialisation of time; the Bergson–Einstein encounter (Société française de philosophie, 1922). The learner raised the block universe themselves. Verify the date and details before writing about it. | 23 | open |
 | 01 #c1-p54 | *Difference and Repetition* reverses the priority of identity over difference. | 44 | open |
 | 01 #c1-p51 | Deleuze's *Cinema 1* builds on Bergson's theses on movement. | 23 or 43 | open |
 | 01 #c1-p36 | Land's capital as a fire consuming every stable form. | 52, 55 | open |
