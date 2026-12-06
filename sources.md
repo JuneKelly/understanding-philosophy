@@ -106,3 +106,4 @@ them before any unit relies on them.
 - 2026-12-06, t23: Plato on Parmenides as "venerable and awesome", *Theaetetus* 183e. Wording put in
   quotation marks from memory (it matches the Levett/Burnyeat rendering as I recall it); Jowett's
   public-domain wording differs. Fetch Jowett before using it in unit 2.
+- 2026-12-06, t25: Plato, *Sophist*, "is not" as "is other than" (around 257b). From memory; due in unit 2.

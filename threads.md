@@ -12,9 +12,10 @@ Status: `open`, `delivered (<unit> #<block>)`, or `moved → <unit> (reason)`.
 | 01 #c1-p20 | Correct the learner's spatial picture of the Forms ("a true TRIANGLE somewhere in the void"; see learner.md). | 02 | open |
 | 01 #c1-l02, #c1-p23 | Plato's radical-flux reading of Heraclitus becomes his account of the sensible world (Cratylus, Theaetetus). The learner guessed this unprompted (t10, 2026-12-06), and the reply cited Aristotle, *Metaphysics* I.6 (flux of sensibles from Cratylus, plus Socratic definitions, leads to the Forms). Fetch and verify that passage before quoting it in unit 2. | 02 | open |
 | 01 #c1-p48 | Reason vs the senses, appearance vs reality: Plato's version (Cave, Divided Line). | 02 | open |
+| 01 #c1-chk5 (feedback, t25) | Plato's *Sophist*: "is not" as "is other than" (not-being as difference), the parricide of Parmenides. Promised in feedback. Verify the passage (around 257b) before quoting. | 02 | open |
 | 01 #c1-p05 | Explain "material cause" (Aristotle's four causes). | 03 | open |
 | 01 #c1-chk2 (feedback, t8) | The river as a persisting *pattern* rather than an aggregate of water: pick it up as form vs matter. The learner reached this by themselves. | 03 | open |
-| 01 #c1-l04 | Aristotle's answer to Parmenides: "what is not" is ambiguous; potentiality vs actuality. | 03 | open |
+| 01 #c1-l04 | Aristotle's answer to Parmenides: "what is not" is ambiguous; potentiality vs actuality. The learner reached the equivocation themselves in c1-chk5 attempt 2 (t25); build on their "preconditions and causes". | 03 | open |
 | 01 #c1-p50, #c1-chk7 | Aristotle's own reply to the Arrow: time isn't composed of indivisible moments (*Physics* VI.9–10; see sources.md). Unit 1 held this back so as not to give away check c1-chk7. | 03 | open |
 | 01 #c1-l04 | The atomists' void, inherited by Lucretius, and why Deleuze loves Lucretius. | 04 | open |
 | 01 #c1-p07 | The one and the many; "pluralism = monism". | 07, 47 | open |
