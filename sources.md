@@ -107,3 +107,5 @@ them before any unit relies on them.
   quotation marks from memory (it matches the Levett/Burnyeat rendering as I recall it); Jowett's
   public-domain wording differs. Fetch Jowett before using it in unit 2.
 - 2026-12-06, t25: Plato, *Sophist*, "is not" as "is other than" (around 257b). From memory; due in unit 2.
+- 2026-12-06, t31: Russell's "at-at" theory of motion (*Principles of Mathematics*, 1903, around §447) as the
+  reply to the Arrow that gives up P3. From memory; verify before units 3 or 23 use it.

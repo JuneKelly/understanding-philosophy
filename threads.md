@@ -16,7 +16,7 @@ Status: `open`, `delivered (<unit> #<block>)`, or `moved → <unit> (reason)`.
 | 01 #c1-p05 | Explain "material cause" (Aristotle's four causes). | 03 | open |
 | 01 #c1-chk2 (feedback, t8) | The river as a persisting *pattern* rather than an aggregate of water: pick it up as form vs matter. The learner reached this by themselves. | 03 | open |
 | 01 #c1-l04 | Aristotle's answer to Parmenides: "what is not" is ambiguous; potentiality vs actuality. The learner reached the equivocation themselves in c1-chk5 attempt 2 (t25); build on their "preconditions and causes". | 03 | open |
-| 01 #c1-p50, #c1-chk7 | Aristotle's own reply to the Arrow: time isn't composed of indivisible moments (*Physics* VI.9–10; see sources.md). Unit 1 held this back so as not to give away check c1-chk7. | 03 | open |
+| 01 #c1-p50, #c1-chk7 | Aristotle's own reply to the Arrow: time isn't composed of indivisible moments (*Physics* VI.9–10; see sources.md). Unit 1 held this back so as not to give away check c1-chk7. The feedback on c1-chk7 (t31) mentioned it only briefly, as "Aristotle has his own version of this reply", and named Russell's at-at theory as the reply that gives up P3. | 03 | open |
 | 01 #c1-l04 | The atomists' void, inherited by Lucretius, and why Deleuze loves Lucretius. | 04 | open |
 | 01 #c1-p07 | The one and the many; "pluralism = monism". | 07, 47 | open |
 | 01 #c1-p45 | Leibniz names the principle of sufficient reason; tie back to Parmenides' "later rather than sooner". | 08 | open |
@@ -25,6 +25,7 @@ Status: `open`, `delivered (<unit> #<block>)`, or `moved → <unit> (reason)`.
 | 01 #c1-p48 | Reason vs the senses again: Descartes; Kant's phenomena/noumena. | 06, 11–12 | open |
 | 01 #c1-p36 | Nietzsche's Heraclitus (*Philosophy in the Tragic Age*, *Twilight*), including his twist that even Heraclitus wronged the senses, which "do not lie at all". | 18, 19 | open |
 | 01 #c1-p51 | Bergson on Zeno and the "cinematographic" intellect. | 23 | open |
+| 01 #c1-chk7 (feedback, t31) | Bergson against the at-at theory: the frames together don't add up to motion. The learner's objection ("removing time can't reveal motion") is a starting point. | 23 | open |
 | 01 #c1-g06 | Philosophy against doxa (Deleuze). | 44 | open |
 | 01 #c1-g10 (and reply in t21) | The block universe as a spatialisation of time; the Bergson–Einstein encounter (Société française de philosophie, 1922). The learner raised the block universe themselves. Verify the date and details before writing about it. | 23 | open |
 | 01 #c1-p54 | *Difference and Repetition* reverses the priority of identity over difference. | 44 | open |
