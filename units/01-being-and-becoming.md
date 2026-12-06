@@ -42,6 +42,10 @@ An **argument**, in the philosophical sense, is not a quarrel. It is a set of cl
 
 An argument is **valid** when the conclusion *follows from* the premises: if the premises were true, the conclusion would have to be true. Validity is about the *link* between premises and conclusion, not about whether the premises actually are true. This argument is valid: {#c1-p10}
 
+:::gloss {#c1-g08 for=c1-p10}
+**Entailment.** The usual name for the link that makes an argument valid: the premises *entail* the conclusion, or the conclusion is a *logical consequence* of them. Related words: *inference* is the act of drawing a conclusion, while entailment is the relation itself. A *deductive* argument is one meant to be valid. An *inductive* argument, which goes from observed cases to a general rule, makes its conclusion probable but never guarantees it (Hume, unit 10). A *non sequitur* ("it does not follow") is a conclusion the premises don't support. A *syllogism* is the two-premise form of the cat examples below, which Aristotle studied (unit 3).
+:::
+
 ```text {#c1-pre1}
 P1. All cats are reptiles.
 P2. Tom is a cat.
@@ -109,6 +113,18 @@ So there are two readings, and scholars still divide over them. {#c1-p25}
 
 - **The radical flux reading** (Plato's, and Cratylus's): everything is changing in every respect all the time, so nothing has a stable identity, and stable knowledge of the world is impossible.
 - **The unity-in-change reading** (favoured by many modern scholars): Heraclitus's point is that things *keep* their identity *through* change, and indeed by means of it. Stability is a pattern in process, not an absence of process. {#c1-l02}
+
+:::gloss {#c1-g09 for=c1-l02}
+**Which question are we asking?** This list is about the *reading*: what Heraclitus meant. It isn't about whether everything really does change. Keep the levels apart, because each takes different evidence:
+
+| Level | The question | Evidence that counts |
+|---|---|---|
+| The world | Is it true that everything changes? | Arguments, observation, counterexamples |
+| The text | What did Heraclitus actually say? | The fragments, and how reliable our sources are |
+| The reading | Which interpretation of his words is best? | Fit with *all* the fragments, charity |
+
+Validity (does the conclusion follow?) cuts across all three levels.
+:::
 
 ### Fire and measure {#c1-h7}
 

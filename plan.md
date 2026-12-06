@@ -404,3 +404,7 @@ stations and set up the later ones. Unit-level set-ups and pay-offs are tracked 
   comes from it, and made it a prerequisite of the hauntology unit. Named Braudel and Hayek in the
   Land II unit. Added objectives O17 (feminist theory) and O18 (fictions and esoteric sources).
   Renumbered the unwritten units 40–54 as 43–57.
+- 2026-12-06 · House-style addition for units 2 onward: each check says which level it asks
+  about (the world, the text, a reading of the text, or validity), and the prose points out when
+  it changes level. The learner said they struggle to keep these apart (learner.md, t14).
+  No change to the syllabus.

@@ -10,14 +10,16 @@ Status: `open`, `delivered (<unit> #<block>)`, or `moved → <unit> (reason)`.
 |---|---|---|---|
 | 01 #c1-p20, #c1-l04, #c1-chk8 | Plato accepts the diagnostic's hidden premise P2 ("knowledge is only possible of what does not change"). Show how the Forms follow from it. | 02 | open |
 | 01 #c1-p20 | Correct the learner's spatial picture of the Forms ("a true TRIANGLE somewhere in the void"; see learner.md). | 02 | open |
-| 01 #c1-l02, #c1-p23 | Plato's radical-flux reading of Heraclitus becomes his account of the sensible world (Cratylus, Theaetetus). | 02 | open |
+| 01 #c1-l02, #c1-p23 | Plato's radical-flux reading of Heraclitus becomes his account of the sensible world (Cratylus, Theaetetus). The learner guessed this unprompted (t10, 2026-12-06), and the reply cited Aristotle, *Metaphysics* I.6 (flux of sensibles from Cratylus, plus Socratic definitions, leads to the Forms). Fetch and verify that passage before quoting it in unit 2. | 02 | open |
 | 01 #c1-p48 | Reason vs the senses, appearance vs reality: Plato's version (Cave, Divided Line). | 02 | open |
 | 01 #c1-p05 | Explain "material cause" (Aristotle's four causes). | 03 | open |
+| 01 #c1-chk2 (feedback, t8) | The river as a persisting *pattern* rather than an aggregate of water: pick it up as form vs matter. The learner reached this by themselves. | 03 | open |
 | 01 #c1-l04 | Aristotle's answer to Parmenides: "what is not" is ambiguous; potentiality vs actuality. | 03 | open |
 | 01 #c1-p50, #c1-chk7 | Aristotle's own reply to the Arrow: time isn't composed of indivisible moments (*Physics* VI.9–10; see sources.md). Unit 1 held this back so as not to give away check c1-chk7. | 03 | open |
 | 01 #c1-l04 | The atomists' void, inherited by Lucretius, and why Deleuze loves Lucretius. | 04 | open |
 | 01 #c1-p07 | The one and the many; "pluralism = monism". | 07, 47 | open |
 | 01 #c1-p45 | Leibniz names the principle of sufficient reason; tie back to Parmenides' "later rather than sooner". | 08 | open |
+| 01 #c1-chk2 (feedback, t8) | Name Leibniz's law (the indiscernibility of identicals: if A is B, whatever is true of A is true of B), used informally in the feedback on the river check (same water, no river). Distinguish it from the identity of indiscernibles. | 08 | open |
 | 01 #c1-p50 | Optional: the calculus and infinitesimals as the modern answer to Zeno's dichotomy (supertasks remain contested). | 08 | open |
 | 01 #c1-p48 | Reason vs the senses again: Descartes; Kant's phenomena/noumena. | 06, 11–12 | open |
 | 01 #c1-p36 | Nietzsche's Heraclitus (*Philosophy in the Tragic Age*, *Twilight*), including his twist that even Heraclitus wronged the senses, which "do not lie at all". | 18, 19 | open |

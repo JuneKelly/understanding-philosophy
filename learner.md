@@ -65,13 +65,18 @@ Diagnostic, 2026-12-05 (answers in the learner's words where useful):
 - Non-Western material: only where the CCRU milieu actually draws on it, as sections within later
   units.
 - Kant is covered fully here; the `../kant` workbook stays separate and isn't a prerequisite.
+- **Name the level of each question** (self-identified difficulty, 2026-12-06, t14): the learner
+  struggles to keep apart claims about the world, what a text says, and readings of the text.
+  In every unit from 2, say which level each check asks about (world / text / reading /
+  validity), and point out when the prose changes level. Unit 1's gloss c1-g09 has the table.
+- When the learner says "briefly", answer briefly.
 
 ## Objectives
 
 | Objective | Status | Evidence |
 |---|---|---|
-| O1 Reconstruct and assess arguments | emerging | Diagnostic Q6: spotted the missing link, gave a counterexample, didn't name the hidden premise |
-| O2 Being/becoming; Plato and Aristotle | emerging | Diagnostic: popular picture of the Forms; Aristotle's terms known only loosely; Parmenides unknown |
+| O1 Reconstruct and assess arguments | emerging | Diagnostic Q6: spotted the missing link, gave a counterexample, didn't name the hidden premise. c1-chk2 attempt 1 (2026-12-06, conf 2): Solid. Supplied the hidden premise ("a river is precisely its water") without marking it [hidden], attacked it, and saw the river as constituted by flow. Their counterexample (ordinary usage: "that's the Thames" twice) can be dodged by a strict-identity defender; feedback offered "same water, no river". Next step: counterexamples that survive the strongest version of the opponent's claim |
+| O2 Being/becoming; Plato and Aristotle | emerging | Diagnostic: popular picture of the Forms; Aristotle's terms known only loosely; Parmenides unknown. c1-chk1 attempt 1 (2026-12-05, conf 2): Partly there. Good criteria for an *archē* (source and return), explanatory scope, counterexamples count against. Missed mechanism (Anaximenes's condensation/rarefaction) and comparing against the rival; didn't answer the philosophy-vs-myth half. Attempt 2 (conf 2): Solid. Added mechanism, unprompted point that one general principle beats special cases, and openness to challenge as the mark of philosophy. Still didn't argue against the rival's candidate, or link openness to explanation by nature (both explained in feedback). c1-chk3 attempt 1 (2026-12-06, conf 3): Solid. Accurate account of both readings; argued from "measure"/"exchange" (B30/B90) for unity-in-change. **Confident on one wrong step:** equated radical flux with chaos and slid from stable identities to knowledge of laws of change. Feedback: flux concerns identity, not lawlessness, and a radical-flux reader can grant the measure as the one non-sensible constant (Plato's move); pointed to "this world… was ever… an ever-living Fire" as stronger evidence. Revisit flux ≠ chaos in unit 2 |
 | O3 Hellenistic schools; analogy vs univocity | not started | |
 | O4 Rationalism vs empiricism | emerging | Diagnostic: cogito's role grasped; Spinoza only verbally; Hume blurred toward Kant |
 | O5 Kant's critical turn | not started | Kant workbook: knows the meaning of *a priori* |
@@ -90,3 +95,7 @@ Diagnostic, 2026-12-05 (answers in the learner's words where useful):
 | O18 Fictions and esoteric sources of the CCRU | not started | |
 
 ## Inquiry log
+- 2026-12-05 · 01-being-and-becoming #c1-p10 · reaching for a word for the premise–conclusion link ("tip of my tongue") → answered *entailment*, with inference/deduction/induction/non sequitur; added gloss c1-g08. The word was *syllogism* (added to the gloss). Fits their habit of pinning down terminology
+- 2026-12-06 · 01-being-and-becoming #c1-l02 · guessed that Plato takes the radical-flux reading to its conclusion, so stable knowledge must be of something other than the changing world → confirmed (Aristotle, *Metaphysics* I.6) and cautioned against "other world" (spatial picture, unit 2). Anticipating the next move unprompted; wants brief answers when they say so
+- 2026-12-06 · 01-being-and-becoming (unit thread, re c1-chk3 feedback) · checked their grasp: the world as a counterexample to radical flux → right; but they added "denying it would leave us rudderless". Pointed out that the argument is textual (Heraclitus's own words), and that theirs was an appeal to consequences. Watch for consequence-based reasoning in O1 checks
+- 2026-12-06 · 01-being-and-becoming (unit thread, t14 turns 2–3) · realised the object was the reading, not the world; said they struggle to tell apart "claims about the nature of reality, versus the reading of the claims" → gave a world/text/reading (+ validity) table, added gloss c1-g09, and recorded a preference to name the level of each check from unit 2 on
