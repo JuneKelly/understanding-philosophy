@@ -292,6 +292,18 @@ This gives later philosophy a dilemma. Our senses show change and plurality ever
 
 The deepest legacy is this. Parmenides makes **Being**, the stable, self-identical, unchanging, the thing reason is after. For most of the history of Western philosophy, identity and permanence are what's real, and becoming is a lesser, derivative or illusory status. The thinkers this course is heading toward set out to reverse that ranking. Deleuze's *Difference and Repetition* (1968) aims to think difference and becoming *first*, rather than as deviations from identity. In that sense the whole road from here to the CCRU is a long quarrel between the heirs of Parmenides and the heirs of Heraclitus. {#c1-p54}
 
+:::gloss {#c1-g11 for=c1-p54}
+**Is Being an *archē*?** Only half. *Archē* means both *origin* (what things come from and return to) and *ruling principle*.
+
+| | What's basic | Origin? | Governs? | How known |
+|---|---|---|---|---|
+| Milesians | a stuff (water, air, *apeiron*) | yes | via a mechanism (condensation) | reasoning beyond appearances |
+| Heraclitus | fire, a process | yes ("exchange for Fire") | yes: the *logos*, the measure | grasping the *logos* |
+| Parmenides | Being | no: nothing comes to be | nothing to govern | reason alone, against the senses |
+
+Being keeps the *archē*'s role as the object of reason, but it can't be an origin, because nothing comes into being. Parmenides rejects the presupposition of the *archē* question, that the many come *from* the one.
+:::
+
 :::check {#c1-chk8 objective=O2}
 Go back to the diagnostic argument: (P1) Everything changes; (P2) knowledge is only possible of what does not change; (C) so nothing can be known. For each of Heraclitus, Parmenides, Plato (as described above) and the atomists, say which of P1 and P2 they would accept or reject, and so how each escapes the conclusion (or doesn't). Where do you stand yourself?
 :::

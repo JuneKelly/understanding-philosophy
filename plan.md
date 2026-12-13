@@ -408,3 +408,8 @@ stations and set up the later ones. Unit-level set-ups and pay-offs are tracked 
   about (the world, the text, a reading of the text, or validity), and the prose points out when
   it changes level. The learner said they struggle to keep these apart (learner.md, t14).
   No change to the syllabus.
+- 2026-12-13 · Unit 2 written with more than the syllabus entry named, to deliver promises from
+  unit 1 and its check feedback (threads.md): the *Cratylus* and Aristotle's *Metaphysics* I.6
+  on flux, knowledge vs opinion (*Republic* V), compresence of opposites, the *Sophist*'s
+  not-being as difference, and its likeness/phantasm distinction as the source of the
+  "simulacrum". 9 checks, each labelled with its level. No change to other units.
